@@ -1,0 +1,34 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>True Beauty</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <main id="app">
+        <h1>True Beauty</h1>
+
+        <div class="card">
+            <strong>Official Trailer</strong>
+            <iframe id="trailer" width="100%" height="315" allow="autoplay; encrypted-media" frameborder="0"
+                allowfullscreen></iframe>
+        </div>
+
+        <div class="controls">
+            <button id="cast-btn">Cast & Characters</button>
+            <button id="ep-btn">Episodes</button>
+            <button id="sort-btn">Reverse Order</button>
+            <button id="quiz-btn">Play Cast Quiz</button>
+            <input id="search" placeholder="Search character or actor..." />
+        </div>
+
+        <div id="cards" class="grid"></div>
+    </main>
+</body>
+
+</html>
